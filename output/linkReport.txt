@@ -1,0 +1,23 @@
+--- Link 404 Report for https://pickles4life.org ---
+Total Links Checked: 18
+
+[OK] 200 - https://pickles4life.org/stories.html
+[OK] 200 - https://pickles4life.org/brianna-judson.html
+[OK] 200 - https://pickles4life.org/konner-clawson.html
+[OK] 200 - https://pickles4life.org/julia-wasden.html
+[OK] 200 - https://pickles4life.org/mckenly-day.html
+[OK] 200 - https://pickles4life.org/chance-wiese.html
+[OK] 200 - https://pickles4life.org/activities.html
+[OK] 200 - https://pickles4life.org/index.html
+[OK] 200 - https://pickles4life.org/about-us.html
+[OK] 200 - https://pickles4life.org/noah-perkins.html
+[OK] 200 - https://pickles4life.org/friends.html
+[OK] 200 - https://pickles4life.org/ridge-poll.html
+[OK] 200 - https://pickles4life.org/spencer-nay.html
+[OK] 200 - https://pickles4life.org/abbie-barker.html
+[OK] 200 - https://pickles4life.org/garrett-otto.html
+[OK] 200 - https://pickles4life.org/ashlyn-hall.html
+[OK] 200 - https://pickles4life.org/abby-bartholomew.html
+[OK] 200 - https://pickles4life.org/grace-richardson.html
+
+Summary: 0 broken links found out of 18 total links.
